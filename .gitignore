@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+
+# Pytest
+.pytest_cache/
+
+# Data
+data/*/
+outputs/*.mp4
+outputs/*.png
+models/
